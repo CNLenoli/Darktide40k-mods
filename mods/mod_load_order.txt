@@ -1,0 +1,244 @@
+-- ################################################################
+-- 在下方输入用户模组名称，每行一个
+-- 列表顺序决定模组加载优先级
+-- 禁止修改模组文件夹名称
+-- 无需手动添加'base'和'dmf'基础模块
+-- 删除前方的两个横杠符号与后面的中文注释后，可以将这部分mod加入游戏中，重启游戏后生效，比如下面的武器自定义mod就可以这样做
+--servo_friend 召唤一个伺服颅骨为玩家提供照明
+--extended_weapon_customization 武器自定义，魔改以及为远程武器添加瞄准镜，容易报错、游戏卡顿，如果觉得掉帧去掉这个mod
+--已知问题
+--Stimmfo打完关卡时如果药剂没用掉，出图后回到大厅依然能看到药说明
+--AutoLoot：自动拾取，虽然我默认关闭但依旧有几率自己拾取
+--WillOfTheEmperor 新建的小号过剧情任务会卡死，玩小号过任务得删除这个（法务官除外）
+--visible_equipment 之前是武器自定义前置，现在独立出来，可以用背负的方式显示其他玩家装备的第二套武器（尚未完成，可能导致掉帧）
+--creature_spawner：不删除场上额外刷出的某些单位就切换特工，会导致游戏跳出
+--Power_DI：buff报错跳出
+--crosshair_hud、crosshair_remap、Perspectives：准星报错跳出（这三个会导致游戏出现crosshair报错以及 → 什么mod会导致在哀星号上一直显示准星啊,我想关都关不掉）
+--claim_all_penances 一键领取所有已解锁苦修奖励，使命枷锁版本会炸等待修复
+--Inventory2D 法务官版本不在适用
+--AutoTag 目前会导致法务官无法正常标记敌人，但其他职业可以正常使用
+--Skitarius 战斗序列，目前有大量问题，比如阻止灵能优化的防自爆效果、武器充能失败等等
+--Tertium4Or5 单人模式下，玩家可以用自身角色替代本该出现的1级机器人，目前仅适用于新创建的职业，注意老兵不能带等离子会导致游戏崩溃
+--TrueSoloQoL 单人模式下，禁用机器人，添加自动重开、暂停和传送功能
+--如果依旧出现package_manager.lua:502报错，尝试关闭LessAnnoyingArbites、LessAnnoyingFx、FXlimiter
+-- ################################################################
+CharacterGrid
+LogMeIn
+psych_ward
+animation_events
+master_item_community_patch
+Aura
+emperors_lantern
+ConstantFov
+--weapon_fov 更改武器型号FOV和镜头变焦，注意部分武器是无法变焦的，比如欧格林连喷、老兵等离子之类
+Healthbars
+--ColorCodedHealthbars 彩色编码血条，也能显示敌人名称，有用户说觉得太卡，不介意可以继续用
+NumericUI
+--Perspectives 第三人称，会导致crosshair报错游戏崩溃，不介意可以继续用
+creature_spawner
+SoloPlay
+--DamageNumbers 显示浮动伤害数字，大幅度占用游戏显存，建议只在灵能室内测试BD用
+markers_aio			   
+--WillOfTheEmperor 单人模式下，隐身无敌，巢都渣滓版本需要更新
+--Tertium4Or5 单人模式下，玩家可以用自身角色替代本该出现的1级机器人，目前仅适用于新创建的职业，注意老兵不能带等离子会导致游戏崩溃
+--TrueSoloQoL 单人模式下，禁用机器人，添加自动重开、暂停和传送功能		
+--DatatideTestSpawner 伤害测试，巢都渣滓版本报错
+--testing_utilities 伤害测试，巢都渣滓版本需要更新
+--hitbox_debug_draw 碰撞箱检测工具，开发用
+--AutoTag 自动标记，巢都渣滓版本报错smart_tag_extension，不介意偶尔游戏崩溃可以用
+--AutoPing 自动标记，如果AutoTag能用就不需要这个，巢都渣滓版本报错
+SpecialsTracker
+--servo_friend 伺服颅骨 可能导致游戏崩溃
+--extended_weapon_customization 武器自定义，巢都渣滓版本可用，但部分模块仍在修复中
+--extended_weapon_customization_base_additions 武器自定义扩展，巢都渣滓版本可用，但部分模块仍在修复中
+--extended_weapon_customization_syn_edits 武器自定义扩展syn，巢都渣滓版本可用，但部分模块仍在修复中
+--visible_equipment 背负武器 可能导致游戏崩溃
+--AfterGrenade 巢都渣滓版本需要更新
+--AutoBlitz 巢都渣滓版本需要更新
+--AutoQuell33 自动散热，不过目前防打断的效果不如灵能者优化
+debuff_indicator
+BuffStackHUD
+--better_buff_management 更好的BUFF栏，游戏中默认只有15个buff的UI显示上限，不过我没解决文字全变成？？？的问题（目前会与uptime冲突）
+FullAuto
+KeepSwinging
+UngaBunga
+audible_thrust
+Skitarius
+--DogWhistle  狗哨
+LessAnnoyingArbites
+--helbore_passive_charge 地狱钻激光枪自动蓄力，不过这个mod没什么用，因为全自动射击mod自带快速蓄力射击的功能
+Bubblelicious
+StimmCountdown
+--BrokerStimTimer 兴奋剂冷却+图标
+--BrokerAutoStim 自动注射兴奋剂
+MultiBind
+who_are_you
+true_level
+ManyMoreTry
+ShenheFriendly
+AnonPlayers
+crosshair_remap
+scoreboard
+ovenproof_scoreboard_plugin
+ScoreboardExplosive
+FriendlyFireNotify
+CombatStats
+GlobalStat
+--uptime 这个模组可以测量你的增益效果在战斗中的持续时间。巢都渣滓版本报错
+--RecoveryMeters 显示体力恢复延迟倒计时
+GlowCooldown
+LetMePlayHavoc
+--party_finder_auto_refresh 有玩家反馈，有时候要点申请入队还没点就刷新了，喜欢的可以自行加入
+LoadoutMonitor
+--TeammateHealthbars 队友血条，有玩家反馈太卡了，暂时去掉，喜欢的可以自行加入
+--Triage 有用户说出现报错，虽然我没遇到但还是暂时关了，不介意可以继续用
+smaller_talent_tree
+InspectFromSocial
+InspectFromPartyFinder
+ShowMeRealWeaponStats
+QuickLookCard
+InventoryStats
+MissionGrid
+MissionBrief
+valkyrie
+Spidey Sense
+--FoundYa 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+--CollectibleFinder 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+--heretical_idol_marker 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+--tome_markers 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+--TaintedDevices_markers 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+--tainted_skull_markers 更新标记集成后不再需要，暂时保留是防止版本更新后markers_aio失效
+TalentRefundBelow
+ShareTalents
+LoadoutNames
+Ration Pack
+danger_zone
+whats_in_the_box
+TraumaOutlines
+clear_smoke
+RecolorBossHealthBars
+ItemSorting
+DynamicCrosshair 
+AutoLoot
+--StickyFingers 自动交互，去除是因为即使关闭依然偶尔会进行持续交互，不介意可以继续用
+auto_rations
+pickup_spawner
+bot_spawner
+RickAndMortis
+PerilGauge
+CleanForceBlocking
+DisableScreenEffects	
+i_wanna_see
+LessAnnoyingFx
+LessAnnoyingPing
+FXlimiter
+vfx_limiter
+--BetterFireGrenade特效删除，猜测可能是巢都渣滓版本更新后，渣滓射火箭导致package_manager.lua:502报错的原因，屏蔽后测试一下
+veil_shield
+--OldBlueEyes 高亮蓝针敌人，不太稳定，默认关闭  
+--friend_zone 显示手雷爆炸范围，还没做完，默认关闭
+--LessDoT 现在能用但是不太稳定，需要的可以自行开启
+--GetOutOfTheWay 近距离队友隐形不挡视野，有人反馈不喜欢默认关闭
+--minimap 强化迷你地图，有人反馈不喜欢默认关闭
+ping_duration_changer
+graphics_options
+--granular_settings 通过聊天命令设置灵敏度和视场角（FOV），支持6位小数精度
+EmpowerUntilLimit
+DefaultToHighestBlessingTier
+more_characters_and_loadouts
+--BetterLoadouts 与more_characters_and_loadouts的区别，这个的BD图标是竖排的UI，上面那个是横排的UI
+SortBrunt
+ShowEquippedInLobby
+Lingering Death
+--Stimmfo 显示针剂的详细效果，法务官版本有用户说出现报错，虽然我没遇到但还是暂时关了，不介意可以继续用
+show_crit_chance
+GoToMastery
+quick_level_mastery
+FilterSacrifice
+PsykaniumDefaultDifficulty
+RememberDifficulty
+KillfeedImprovements
+--Killfeed Details 用图标提示敌人的击杀方式，未完成
+hub_hotkey_menus
+modular_menu_buttons
+better_hud_info_view
+--claim_all_penances 一键领取所有已解锁苦修奖励，使命枷锁版本会炸等待修复
+ImprovedPenanceTracking
+PenancesForTheMission
+CorrectMissionVotingInfo
+BioPage
+Remembrancer
+ForTheEmperor
+PingMonitor
+Reconnect
+--for_the_drip 巢都渣滓版本报错ui_profile_spawner.lua:1127
+--for_the_drip_extra 巢都渣滓版本报错ui_profile_spawner.lua:1127
+how_did_I_get_that
+penances_improved
+character_cosmetics_view_improved
+commodores_vestures_improved
+view_premium_character_cosmetics
+weapon_cosmetics_view_improved
+Mourningstar_dialogue_improved
+--hybrid_sprint 混合冲刺奔跑粘滞
+--DefaultSprint 自动跑步，注意有bug，各种模式都可能打断跑步，或者被打断进入跑步状态
+recoil_fix
+--REALPRICES 显示天鹰币商店真实价格，巢都渣滓版本部分人显示报错
+afk
+cancel_loading
+WhosNotReady 
+--guarantee_ability_activation  确保切换武器，巢都渣滓版本不适配新职业
+--guarantee_special_action  确保做出动作，巢都渣滓版本不适配新职业
+--guarantee_weapon_swap 确保切换武器，巢都渣滓版本不适配新职业
+Metal Gear Plasma
+train_timer
+WarpGod
+EmperorsGuidance
+WarpUnboundTimer
+Decode_Helper
+Tree_Helper
+ScanHelper
+TrainSolver
+DecodeMinigameSolver
+--BetterDogTargets 当有玩家掉线或离开时，设置的颜色可能导致游戏崩溃
+GasOutline
+CaptainKillFeed
+--Psykernautics 天地同寿，自爆能炸死敌人时为玩家提示，可以起到类似轮廓线的功能，但会影响游戏性能，看玩家喜好是否开启
+AlwaysOutline
+ChatBlock
+--PerfectIndicator 完美格挡指示器，提示你这一次格挡是否是完美格挡，使命枷锁版本会炸等待修复
+loot_dopamine
+StickySprint
+Mark9
+MarkPreview
+PlayerOutlines
+IME_Enable
+name_it
+MyFavorites
+A La Mode
+red_weapons_at_home
+ModificationIconColor
+StimmsPickupIcon
+RecolorStimms
+ItemBorderColor
+DistinctSideMissionIcons
+MergedTalentStats
+kill_tracker
+xsSplained
+ENLocalizationFIXBlessings
+ENLocalizationFIXCurios
+ENLocalizationFIXTraits
+ENLocalizationFIXTalents
+RULocalizationFIXStores
+WhatTheLocalization
+show_cjk_glyphs
+--loadout_config 巢都渣滓版本报错
+--enginseers_workbench 修改武器所有属性，仅单人模式生效
+MemLeakFix
+
+
+
+
+
+
+ 

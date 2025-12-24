@@ -1,0 +1,25 @@
+local mod = get_mod("Lingering Death")
+
+return {
+	name = "延长死亡提示的时间",
+	description = mod:localize("mod_description"),
+	is_togglable = true,
+   options = {
+      widgets = {         
+      {
+        setting_id = "combat_list_delay",
+        type = "numeric",
+        range = { 1, 60 },
+        default_value = 10,
+        decimals_number = 0,
+        step_size_value = 1,
+        change = function(new_value)
+            mod:set("combat_list_delay", new_value)            
+        end,
+        get = function()
+            return mod:get("combat_list_delay") or 5
+        end
+      },
+    }
+  }
+}

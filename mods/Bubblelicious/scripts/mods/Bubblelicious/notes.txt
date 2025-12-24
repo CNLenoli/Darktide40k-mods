@@ -1,0 +1,45 @@
+class/function/hook notes:
+
+    StateGameplay.on_enter
+    StateGameplay.on_exit
+        use for finding out when match has started or ended
+
+    ForceFieldExtension.remaining_life()
+        use this for deshading icon to show remaining shield hp
+    ForceFieldExtension.remaining_duration()
+        use this for the timer inside the icon (showing remaining bubble time)
+        *doesn't seem to work in live match
+        *can't get husk to work either
+
+    use ForceFieldExtension instead of ForceFieldHealthExtension
+
+
+
+random notes:
+
+    hud element text color/s
+        *located: widget.style.counter_text
+            *relevant: text_color | default_text_color | disabled_text_color
+
+    cheaper version of the current pulse logic (choppy/binary):
+        if math.ceil(remaining) % 2 == 0 then
+            bubblewidget.style.ability_frame_glow.size = { 160, 160 }
+        else
+            bubblewidget.style.ability_frame_glow.size = settings.frame.size
+        end
+
+    lua's 'ternary' (commonly used as such)
+        condition and valA or valB
+        is not a true ternary operation. Be careful if valA can be false/null. 
+        if valA is false/null -> valB will always evaluate/return
+
+
+
+general notes:
+
+    no good idea yet as to how to mix the 2 values (hp/time) & show the outcome to the player well, without using 2 visual representations
+    *TODO: find a good way to show both remaining time & health numerically without overwhelming the player
+
+    DT seems to have an existing shield color change function based on shield (hp/time)?
+    *bubble changes color over time by default
+    *TODO: find & get data from that class/function instead

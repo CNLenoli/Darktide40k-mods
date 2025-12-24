@@ -1,0 +1,41 @@
+return {
+	mod_name = {
+		en = "删除瞎眼特效（火杖罩子喷火器）",
+	},
+	mod_description = {
+		en = "移除妨碍视觉的视觉特效来源",
+	},
+	remove_purgatus_effect = {
+		en = "删除火杖特效"
+	},
+	remove_flamer_effect = {
+		en = "删除喷火器特效"
+	},
+	remove_smite_effect = {
+		en = "删除电手特效"
+	},
+	remove_electro_effect = {
+		en = "删除电杖特效"
+	},
+	remove_shield_effect = {
+		en = "删除灵能罩子、墙特效"
+	},
+	remove_shield_sound = {
+		en = "删除灵能罩子、墙声音"
+	},
+	display_shield_radius = {
+		en = "在地板上画个圈来显示灵能罩子的区域"
+	},
+	shield_group = {
+		en = "更改区域的颜色（000是完全透明，想要什么颜色百度搜RGB照着抄就行）"
+	},
+	R = {
+		en = "红"
+	},
+	G = {
+		en = "绿"
+	},
+	B = {
+		en = "蓝"
+	},
+}
